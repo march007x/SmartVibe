@@ -77,7 +77,7 @@ def status_badge(status, text):
 
 st.markdown("""
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700;800&display=swap');
 
 :root {
     --text: #0f172a;
@@ -91,7 +91,7 @@ st.markdown("""
 }
 
 html, body, [class*="css"] {
-    font-family: 'Inter', 'Noto Sans Thai', sans-serif;
+    font-family: 'Prompt', sans-serif;
 }
 
 .stApp {
