@@ -47,29 +47,27 @@ ICONS = {
 
 def modern_title(icon_name, title, subtitle):
     st.markdown(
-        f"""
-        <div class="top-nav">
-            <div class="brand-mark">{ICONS[icon_name]}</div>
-            <div class="brand-name">SmartVibe</div>
-            <div class="nav-spacer"></div>
-            <div class="nav-link">Dashboard</div>
-            <div class="nav-link">Layer Analysis</div>
-            <div class="nav-button">Real-time</div>
-        </div>
+        f"""<div class="top-nav">
+<div class="brand-mark">{ICONS[icon_name]}</div>
+<div class="brand-name">SmartVibe</div>
+<div class="nav-spacer"></div>
+<div class="nav-link">Dashboard</div>
+<div class="nav-link">Layer Analysis</div>
+<div class="nav-button">Real-time</div>
+</div>
 
-        <section class="hero-panel">
-            <div class="hero-pill">ระบบวิเคราะห์ความสั่นสะเทือนอาคารแบบ Real-time</div>
-            <h1>
-                ให้การตรวจสอบโครงสร้าง<br>
-                <span>ง่ายขึ้น ชัดขึ้น ทันสมัยขึ้น</span>
-            </h1>
-            <p>{subtitle}</p>
-            <div class="hero-actions">
-                <div class="hero-outline">SmartVibe Monitor</div>
-                <div class="hero-primary">เริ่มวิเคราะห์</div>
-            </div>
-        </section>
-        """,
+<section class="hero-panel">
+<div class="hero-pill">ระบบวิเคราะห์ความสั่นสะเทือนอาคารแบบ Real-time</div>
+<h1>
+ให้การตรวจสอบโครงสร้าง<br>
+<span>ง่ายขึ้น ชัดขึ้น ทันสมัยขึ้น</span>
+</h1>
+<p>{subtitle}</p>
+<div class="hero-actions">
+<div class="hero-outline">SmartVibe Monitor</div>
+<div class="hero-primary">เริ่มวิเคราะห์</div>
+</div>
+</section>""",
         unsafe_allow_html=True,
     )
 
